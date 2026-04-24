@@ -55,6 +55,8 @@ Wenig Anpassungsmöglichkeiten direkt im System.
 Wie ein eigenes Haus – ein Unternehmen hat seine eigene SAP-Installation
 mit mehr Kontrolle und Anpassungsmöglichkeiten.
 
+SAP Private Edition läuft nicht zwingend auf SAP-eigenen Servern – SAP kann die Infrastruktur auch bei einem Anbieter wie Azure und AWS mieten (IaaS) und darauf dann S/4HANA betreiben.
+
 ---
 
 ## Clean Core
