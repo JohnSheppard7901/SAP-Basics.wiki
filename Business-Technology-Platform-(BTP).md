@@ -41,4 +41,33 @@ Zum Verständnis wo BTP einzuordnen ist:
 
 ---
 
+
+## Cloud Architektur – Public vs. Private Edition
+
+SAP S/4HANA gibt es in zwei Varianten:
+
+**SAP S/4HANA Cloud Public Edition (Multi-Tenant)**
+Wie ein Hochhaus – viele Unternehmen teilen dieselbe SAP-Installation.
+Jeder hat seine eigenen Daten, aber die Software darunter ist für alle gleich.
+Wenig Anpassungsmöglichkeiten direkt im System.
+
+**SAP S/4HANA Cloud Private Edition (Single-Tenant)**
+Wie ein eigenes Haus – ein Unternehmen hat seine eigene SAP-Installation
+mit mehr Kontrolle und Anpassungsmöglichkeiten.
+
+---
+
+## Clean Core
+
+Egal ob Public oder Private Edition – SAP empfiehlt heute das
+**Clean Core Prinzip**: Der SAP-Kern wird nicht direkt verändert.
+
+Früher hat man SAP-Standardcode direkt modifiziert – das führte dazu dass
+Updates von SAP nicht mehr funktionierten oder sehr aufwändig waren.
+
+Heute gilt: Erweiterungen werden **außerhalb des Kerns** entwickelt,
+entweder auf SAP BTP oder mit moderner ABAP-Entwicklung (**ABAP Cloud**).
+
+
+
 *Letzte Aktualisierung: April 2026*
