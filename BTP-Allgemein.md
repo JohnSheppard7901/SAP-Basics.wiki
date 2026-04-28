@@ -1,5 +1,6 @@
 ## Was ist SAP BTP?
 
+BTP steht für Business Technology Platform.
 SAP BTP ist SAPs **Entwicklerplattform** – also die Umgebung auf der Entwickler
 eigene Anwendungen bauen, SAP-Systeme erweitern und integrieren können.
 
