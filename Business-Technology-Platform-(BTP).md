@@ -28,6 +28,18 @@ Zum Verständnis wo BTP einzuordnen ist:
 - Verschiedene SAP und Nicht-SAP-Systeme integrieren
 - Mobile Apps bauen die mit SAP kommunizieren
 
+
+**Die 4 Säulen von SAP BTP:**
+
+| Säule | Was steckt dahinter? |
+|---|---|
+| **App Development & Automation** | Schnelle Entwicklung eigener Apps, Low-Code-Tools (SAP Build) |
+| **Data & Analytics** | Datenanalyse und datengestützte Entscheidungen |
+| **Integration** | Verbindung zwischen SAP- und Drittanbieter-Systemen |
+| **Artificial Intelligence** | KI direkt in Geschäftsprozesse eingebettet |
+
+
+
 > 💡 **Für Entwickler:** SAP BTP ist der Ort wo du als SAP-Developer
 > arbeiten wirst – nicht direkt im ERP-System, sondern drumherum.
 
