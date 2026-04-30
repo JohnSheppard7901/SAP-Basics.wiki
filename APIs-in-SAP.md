@@ -42,3 +42,17 @@ direkt in der URL:
 
 ---
 
+## SAP Business Accelerator Hub
+
+Der SAP Business Accelerator Hub ([api.sap.com](https://api.sap.com)) ist
+das zentrale **API-Verzeichnis von SAP**.
+
+Als Developer kannst du dort:
+- Alle verfügbaren SAP-APIs durchsuchen (S/4HANA, SuccessFactors, BTP, Concur etc.)
+- API-Dokumentation und Schemas lesen
+- APIs direkt im Browser ausprobieren (Sandbox mit Testdaten)
+- API Keys zur Authentifizierung generieren
+
+> 💡 Vergleichbar mit Swagger UI – aber für alle SAP-Produkte gleichzeitig.
+> Wenn du nicht weißt welche APIs SAP für ein bestimmtes System anbietet,
+> schaust du zuerst hier nach.
