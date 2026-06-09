@@ -130,6 +130,33 @@ So funktioniert der Ablauf vereinfacht:
 3. XSUAA stellt einen **JWT-Token** aus – einen digitalen „Ausweis" mit Benutzerinformationen und Zugriffsrechten.
 4. Mit diesem Token kann der Benutzer auf verschiedene Services zugreifen, ohne sich erneut anzumelden.
 ---
+
+## xs-security.json – Sicherheitserklärung der Anwendung
+
+Als Entwickler musst du XSUAA mitteilen, welche Berechtigungsstruktur
+deine Anwendung hat. Das geschieht über die Datei `xs-security.json` –
+die „Sicherheitserklärung" deiner App. XSUAA liest diese Datei beim
+Deployment und weiß dadurch, welche Rollen und Berechtigungen es für
+diese Anwendung verwalten soll.
+
+Die Datei definiert drei Dinge:
+
+- **xsappname**: Der eindeutige Name deiner Anwendung
+- **Scopes**: Konkrete Einzelberechtigungen (z.B. `IncidentViewer`,
+  `IncidentManager`). Scopes werden mit dem xsappname präfixiert,
+  damit sie über mehrere Apps hinweg eindeutig bleiben.
+- **Role-Templates**: Fassen mehrere Scopes zusammen und bilden die
+  Grundlage für Rollen, die dann im BTP Cockpit zu Rollensammlungen
+  gebündelt und Benutzern zugewiesen werden.
+
+> **Roter Faden:** Entwickler definiert Scopes und Role-Templates in
+> der `xs-security.json` → XSUAA registriert diese Struktur →
+> Administrator bündelt Rollen zu Rollensammlungen im BTP Cockpit →
+> Benutzer erhält Rollensammlung zugewiesen → Rollensammlung landet
+> im JWT Token → Anwendung prüft Token und erlaubt oder verbietet
+> Aktionen.
+
+---
  
 ## App Router
  
